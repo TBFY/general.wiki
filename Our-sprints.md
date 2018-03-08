@@ -26,7 +26,7 @@ Each project should last no longer than two months. Projects are scheduled and p
 ## Responsibility of project leader
 
 * Lead the project-wise sprint planning
-** Review progress of projects/epics
++ Review progress of projects/epics
 ** Review issues
 ** Design new projects/epics
 * Define milestones
