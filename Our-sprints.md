@@ -1,3 +1,5 @@
+## Organization of the sprints
+
 Sprints in our project will have a default duration of 1 month, so as to allow for an easier assignment and control of the tasks that are being performed by our distributed set of partners.
 
 Here you are a brief description of how the sprints are organised:
