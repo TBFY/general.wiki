@@ -27,7 +27,7 @@ Each project should last no longer than two months. Projects are scheduled and p
 
 * Lead the project-wise sprint planning
 + Review progress of projects/epics
-** Review issues
-** Design new projects/epics
++ Review issues
++ Design new projects/epics
 * Define milestones
 * Schedule and prioritize projects/epics  together with sprint master
