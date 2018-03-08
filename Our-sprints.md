@@ -25,9 +25,20 @@ Each project should last no longer than two months. Projects are scheduled and p
 
 ## Responsibility of project leader
 
-* Lead the project-wise sprint planning
-+ Review progress of projects/epics
-+ Review issues
-+ Design new projects/epics
+* Lead the project-wise sprint planning (Review progress of projects, Review issues, Design new projects)
 * Define milestones
-* Schedule and prioritize projects/epics  together with sprint master
+* Schedule and prioritize projects together with sprint master
+
+## Responsibility of project leaders
+
+* Equivalent to conventional sprint leader or group leader
+* Design sprint of individual project/epic (Define the goal of the sprint, Define the scope of the sprint (issues to be addressed))
+* Assemble team and manage team (Who doing what, How long of each task)
+* Manage issue tracking
+* Report progress and outcome of each project
+
+## Responsibility of sprint master 
+
+* The auditor
+* Facilitate the scheduling and prioritization of projects
+* Make sure each project/epic lasts no longer than 2 sprints
