@@ -13,5 +13,21 @@ Steps to follow creating sprints:
 * Issue management (open, close and update issues)
 * Coordinate their sprint team (daily stand-up etc.)
 
+## Milestones
 
+We should have milestones to guide our medium term and long term goals.
 
+## Organization of the projects
+
+Each project should last no longer than two months. Projects are scheduled and prioritized according to milestone plans. 
+
+# Responsibilities
+
+## Responsibility of project leader
+
+* Lead the project-wise sprint planning
+** Review progress of projects/epics
+** Review issues
+** Design new projects/epics
+* Define milestones
+* Schedule and prioritize projects/epics  together with sprint master
