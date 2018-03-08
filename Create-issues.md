@@ -9,12 +9,12 @@ Our list of issues is open to contributions and requests from any TBFY users/dev
 
 .. note:: 
     
-    We use GitHub as our issue tracker. If you don't get have a GitHub account, you can sign-up for free at https://github.com. 
+    We use GitHub as our issue tracker. 
+
+    If you don't get have a GitHub account, sign-up at https://github.com. 
 ```
 
 ### Suggesting new issues
-
-You can suggest new issues in a number of ways. 
 
 #### 1. Adding a new issue/task/story into the backlog (TO BE MODIFIED)
 
