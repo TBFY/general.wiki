@@ -7,4 +7,5 @@ Each repository is divided into projects that are composed of [issues](https://g
 + In progress
 + Done
 
-
+The task leader is free to propose new tasks as issues in each project assigning them to the corresponding team. These issues will be placed initially in the "To do" column and, depending on the state in which the task is, they will be moved to the "In progress" column or "Done" column.
+The methodology used to carry out the work will be based on [sprints](https://github.com/TBFY/general/wiki/Our-sprints).
