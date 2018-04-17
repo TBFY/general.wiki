@@ -18,7 +18,7 @@ Our list of issues is open to contributions and requests from any TBFY users/dev
 
 #### 1. Adding a new issue/task/story into the backlog (TO BE MODIFIED)
 
-You can **[post a 'REQUESTED' issue/task/story](http://github.com/TBFY/general/issues/new?title=NEW%20TASK/ISSUE/USER%20%STORY:%20[Title])**.
+You can **[post a 'REQUESTED' issue/task/story](http://github.com/TBFY/general/issues/new?title=NEW%20TASK-ISSUE-USER%20%STORY)**.
 
 This should contain details about the task/issue/user_story that you want to include, including:
 
